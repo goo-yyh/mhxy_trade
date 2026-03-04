@@ -15,14 +15,14 @@
     "build:pc": "turbo run build --filter=@mhxy/pc"
   },
   "devDependencies": {
-    "@eslint/js": "^9.17.0",
-    "eslint": "^9.17.0",
-    "eslint-plugin-react-hooks": "^5.1.0",
-    "eslint-plugin-react-refresh": "^0.4.16",
-    "globals": "^16.2.0",
-    "prettier": "^3.4.2",
-    "turbo": "^2.3.3",
-    "typescript-eslint": "^8.22.0"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "turbo": "^2.8.13",
+    "typescript-eslint": "^8.56.1"
   },
   "packageManager": "pnpm@9.15.1"
 }
